@@ -1,0 +1,1 @@
+# nextjs-eticaret-platformu
