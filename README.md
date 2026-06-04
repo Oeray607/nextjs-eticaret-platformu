@@ -1,6 +1,6 @@
 --> Proje şu anda aktif geliştirme aşamasındadır. <--
 Neredeyse Bedava (NB) - Full-Stack E-Ticaret Platformu
-Next.js, Prisma ve PostgreSQL kullanılarak sıfırdan geliştirilmiş modern, ölçeklenebilir ve güvenli bir e-ticaret web uygulaması.
+Next.js, PostgreSQL kullanılarak sıfırdan geliştirmeye çalıştığım bir e-ticaret web uygulaması.
 
 
 ## Getting Started
